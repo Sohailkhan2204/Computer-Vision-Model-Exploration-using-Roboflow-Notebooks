@@ -11,11 +11,6 @@
 |---|---|
 | **Name** | Sohail Khan |
 | **Institute** | National Institute of Technology, Jamshedpur |
-| **Branch** | Production Engineering (B.Tech) |
-| **Year** | 3rd Year (entering) |
-| **Portfolio** | [sohailkhan.netlify.app](https://sohailkhan.netlify.app) *(retro/cinematic aesthetic)* |
-| **Interests** | Computer Vision · Generative AI · AI-assisted content creation |
-
 ---
 
 ## 📖 What Is This Repository?
